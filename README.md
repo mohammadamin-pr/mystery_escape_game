@@ -1,55 +1,39 @@
-# Mystery Escape Game
+# 🔐 Mystery Escape Game
 
-## Description
+## 📌 Project Title
+Mystery Escape Game
 
-Mystery Escape Game is a simple text-based adventure game written in Python. The player is trapped in a locked room and must explore the room, find a hidden key, and escape.
+## 📝 Description
+Mystery Escape Game is a simple text-based adventure game developed using Python.
 
-## Features
+In this game, the player wakes up in a locked room and must find a way to escape. The player needs to explore the room, find a hidden key under the table, and use it to unlock the door.
 
-- Explore a mysterious locked room.
-- Find a hidden key under the table.
+The game runs in the terminal and allows players to interact with different objects by choosing options from a menu.
+
+## ✨ Features
 - Check the locked door.
-- Look at the high window.
-- Use a hint to find the key.
-- Use the hint only once.
-- Handle invalid player inputs.
-- Escape the room after finding the key.
+- Search under the table to find a small key.
+- Look at the window.
+- Check the inventory.
+- Collect items during the game.
+- Escape by finding the key and unlocking the door.
+- Interactive menu with keyboard input.
+- Handle invalid choices.
 
-## How to Run
+## 🚀 How to Run
 
 ### Requirements
+- Python 3.x
+- VS Code or any Python IDE.
 
-- Python 3 installed on your computer.
-- Git (only if you want to clone the repository).
 
-### Installation
+### screenshot
+![Mystery Escape Game Gameplay](img.png)
+### Steps
+1. Download or clone the project.
+2. Open the project folder.
+3. Open the terminal.
+4. Run the following command:
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/mohammadamin-pr/mystery_escape_game.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd mystery_escape_game
-   ```
-
-3. Run the game:
-
-   ```bash
-   python main.py
-   ```
-
-4. Follow the instructions in the terminal and try to escape the room!
-
-## Screenshots
-
-Here is a screenshot of the game:
-
-![Mystery Escape Game Gameplay](screenshot/gameplay.png)
-
-## Contributors
-
-- [mohammadamin-pr](https://github.com/mohammadamin-pr) - Project creator and developer.
+```bash
+python main.py
