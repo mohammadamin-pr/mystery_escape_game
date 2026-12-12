@@ -14,6 +14,8 @@ Mystery Escape Game is a simple text-based adventure game written in Python. The
 - Use the hint only once.
 - Handle invalid player inputs.
 - Escape the room after finding the key.
+- Earn points by finding the key and escaping the room.
+- View your final score at the end of the game.
 
 ## How to Run
 
